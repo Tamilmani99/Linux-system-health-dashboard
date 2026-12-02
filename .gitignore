@@ -1,0 +1,67 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Local application data
+data/
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+# Environment and editor backups
+.env
+.env.*
+!.env.example
+*.save
+*~
+
+# Root-level npm artifacts
+/package-lock.json
+/node_modules/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local application data
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment and editor files
+.env.*
+!.env.example
+.vscode/
+.idea/
